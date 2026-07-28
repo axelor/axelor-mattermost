@@ -16,13 +16,9 @@
   </form>
 
   <action-group name="action-user-group-on-save">
-    <action name="action-user-method-validate"/>
+    <action name="action-method-user-save"/>
     <action name="action-user-method-update-mattermost"/>
   </action-group>
-
-  <action-method name="action-user-method-validate">
-    <call class="com.axelor.apps.base.web.UserController" method="validate"/>
-  </action-method>
 
   <action-method name="action-user-method-update-mattermost">
     <call class="com.axelor.apps.mattermost.user.web.UserController" method="updateMattermost"/>
