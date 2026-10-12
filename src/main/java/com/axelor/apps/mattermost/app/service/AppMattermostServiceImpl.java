@@ -1,7 +1,7 @@
 package com.axelor.apps.mattermost.app.service;
 
-import com.axelor.apps.app.db.AppMattermost;
 import com.axelor.db.Query;
+import com.axelor.studio.db.AppMattermost;
 
 public class AppMattermostServiceImpl implements AppMattermostService {
   @Override

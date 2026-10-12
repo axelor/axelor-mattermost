@@ -1,7 +1,5 @@
 package com.axelor.apps.mattermost.mattermost.service;
 
-import com.axelor.apps.app.db.AppMattermost;
-import com.axelor.apps.app.db.repo.AppMattermostRepository;
 import com.axelor.apps.base.AxelorException;
 import com.axelor.apps.base.db.repo.TraceBackRepository;
 import com.axelor.apps.base.service.exception.TraceBackService;
@@ -19,6 +17,8 @@ import com.axelor.db.JPA;
 import com.axelor.db.Query;
 import com.axelor.db.tenants.TenantResolver;
 import com.axelor.i18n.I18n;
+import com.axelor.studio.db.AppMattermost;
+import com.axelor.studio.db.repo.AppMattermostRepository;
 import com.google.inject.Inject;
 import com.google.inject.persist.Transactional;
 import java.io.IOException;

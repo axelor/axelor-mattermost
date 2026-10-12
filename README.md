@@ -12,8 +12,6 @@ This entreprise module add Mattermost management on Axelor Open Suite with teams
 | 8.4                      | 8.4                         | 8.4.+                     |
 | 8.5                      | 8.5                         | 8.5.+                     |
 | 9.0                      | 9.0                         | 9.0.+                     |
-| 9.1                      | 9.1                         | 9.1.+                     |
-| 9.2                      | 9.2                         | 9.2.+                     |
 
 axelor-project is required for mattermost to work
 
