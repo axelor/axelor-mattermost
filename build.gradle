@@ -22,8 +22,8 @@ java {
 group = "com.axelor.apps"
 
 axelor {
-	title "Axelor :: Mattermost"
-	description "Axelor Mattermost"
+	title = "Axelor :: Mattermost"
+	description = "Axelor Mattermost"
 }
 
 changelog {

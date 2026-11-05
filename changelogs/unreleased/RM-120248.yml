@@ -1,0 +1,12 @@
+---
+title: Upgrade to AOS 10.0.0 and follow the move of the app entities from Axelor Studio to Axelor Foundation
+type: change
+description: |
+  The module now requires AOS 10.0.0 and AOP 10.0.0.
+
+  AppMattermost and the App extension move from `com.axelor.studio.db` to `com.axelor.apps.app.db` (AOS RM-119964).
+
+  Migration: run the AOS migration script 119966, then `scripts/RM-120248.sql`, which renames the
+  `studio_app_mattermost` table (with its sequence and indexes) `app_app_mattermost`. Both must run before the first
+  start of the new version. Customized reports and scripts referring to `studio_app*` tables or to
+  `com.axelor.studio.db.App*` must be updated by hand.
